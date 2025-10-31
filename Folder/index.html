@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&display=swap');
+
+
+        .widthHandeler {
+            max-width: 100%;
+            justify-content: center;
+            display: flex;
+            padding: 20px;
+            overflow-x: auto;
+            /* if more cards, they scroll instead of overflow */
+        }
+
+        .flex {
+            display: flex;
+            align-items: flex-start;
+            /* flex-wrap: wrap; */
+            /* make cards wrap to next line */
+            justify-content: center;
+            /* center cards horizontally */
+            gap: 20px;
+            /* add spacing between cards */
+        }
+
+
+        .oneBox {
+            position: relative;
+            width: 260px;
+            padding: 4px;
+            height: 410px;
+        }
+
+        .rate {
+            position: absolute;
+            font-size: x-large;
+            right: 10px;
+            top: 10px;
+        }
+
+        .cardImage {
+            width: 260px;
+            height: 260px;
+            /* added height for better proportion */
+            object-fit: cover;
+            padding-bottom: 10px;
+            border-radius: 10px;
+        }
+
+        .gap-full {
+            justify-content: space-between;
+            margin: 0px 10px 0px 10px;
+        }
+
+        .cardHeading {
+            font-size: 23px;
+            margin: 0px !important;
+            font-family: 'Outfit', sans-serif;
+            font-weight: 600;
+            font-style: normal;
+            line-height: 100%;
+            letter-spacing: 0%;
+            padding-bottom: 10px;
+        }
+
+        .description {
+            font-family: 'Outfit', sans-serif;
+            font-weight: bold;
+            font-style: normal;
+            color: #1f1616;
+            font-size: 15px;
+            line-height: 19px;
+            margin: 0px;
+            letter-spacing: 0%;
+            padding-bottom: 10px;
+        }
+
+        .price {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            font-style: normal;
+            font-size: 20px;
+            line-height: 30px;
+            letter-spacing: 0%;
+            margin: 0;
+            padding-bottom: 10px;
+            margin-top: 10px;
+        }
+
+        .custumMaroon {
+            padding: 12px;
+            border-radius: 5px;
+            background-color: #2A0000;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .custumMaroon:hover {
+            background-color: #4a0000;
+        }
+
+        .rate svg :active {
+            fill: #ff0000;
+        }
+
+        .CenterText {
+            display: flex;
+            justify-content: center;
+            margin: 5;
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            font-style: normal;
+            /* SemiBold */
+            font-size: 32px;
+            line-height: 100%;
+            letter-spacing: 4%;
+            text-transform: uppercase;
+
+        }
+
+        .mb-5{
+            margin-bottom: 90px !important;
+        }
+    </style>
+</head>
+
+<body>
+    <h2 class="CenterText">Our Spacil Coffee</h2>
+    <div class="widthHandeler mb-5">
+        <div class="flex">
+            <div class="oneBox">
+                <span class="rate"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                        width="24px" fill="#FFFFFF">
+                        <path
+                            d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z" />
+                    </svg></span>
+                <img src="CoffeMug.png" class="cardImage" alt="">
+                <h5 class="cardHeading">HOT COFFEE MENU</h5>
+                <p class="description">Our signature medium-roast blend with notes of chocolate and caramel</p>
+                <div class="flex gap-full">
+                    <p class="price"><b>Rs. 600</b></p>
+                    <button class="custumMaroon">Order Now</button>
+                </div>
+            </div>
+            <div class="oneBox">
+                <span class="rate"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                        width="24px" fill="#FFFFFF">
+                        <path
+                            d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z" />
+                    </svg></span>
+                <img src="secondMug.png" class="cardImage" alt="">
+                <h5 class="cardHeading">Americano</h5>
+                <p class="description">Rich espresso shots diluted with hot wate</p>
+                <div class="flex gap-full">
+                    <p class="price"><b>Rs. 450</b></p>
+                    <button class="custumMaroon">Order Now</button>
+                </div>
+            </div>
+            <div class="oneBox">
+                <span class="rate"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                        width="24px" fill="#FFFFFF">
+                        <path
+                            d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z" />
+                    </svg></span>
+                <img src="CuteCup.png" class="cardImage" alt="">
+                <h5 class="cardHeading">Caramel Macchiato</h5>
+                <p class="description">Espresso combined with vanilla syrup, steamed milk,</p>
+                <div class="flex gap-full">
+                    <p class="price"><b>Rs. 700</b></p>
+                    <button class="custumMaroon">Order Now</button>
+                </div>
+            </div>
+            <div class="oneBox">
+                <span class="rate"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                        width="24px" fill="#FFFFFF">
+                        <path
+                            d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z" />
+                    </svg></span>
+                <img src="lastSpacilCoffe.png" class="cardImage" alt="">
+                <h5 class="cardHeading">Hazelnut Latte</h5>
+                <p class="description">Creamy latte infused with premium hazelnut syrup</p>
+                <div class="flex gap-full">
+                    <p class="price"><b>Rs. 750</b></p>
+                    <button class="custumMaroon">Order Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <h2 class="CenterText">Our Spacil Drinks</h2>
+    <div class="widthHandeler">
+        <div class="flex">
+            <div class="oneBox">
+                <span class="rate"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                        width="24px" fill="#FFFFFF">
+                        <path
+                            d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z" />
+                    </svg></span>
+                <img src="NextSecFirstImg.png" class="cardImage" alt="">
+                <h5 class="cardHeading">HOT COFFEE MENU</h5>
+                <p class="description">Our signature medium-roast blend with notes of chocolate and caramel</p>
+                <div class="flex gap-full">
+                    <p class="price"><b>Rs. 600</b></p>
+                    <button class="custumMaroon">Order Now</button>
+                </div>
+            </div>
+            <div class="oneBox">
+                <span class="rate"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                        width="24px" fill="#FFFFFF">
+                        <path
+                            d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z" />
+                    </svg></span>
+                <img src="NextSecSecImg.png" class="cardImage" alt="">
+                <h5 class="cardHeading">Americano</h5>
+                <p class="description">Rich espresso shots diluted with hot wate</p>
+                <div class="flex gap-full">
+                    <p class="price"><b>Rs. 450</b></p>
+                    <button class="custumMaroon">Order Now</button>
+                </div>
+            </div>
+            <div class="oneBox">
+                <span class="rate"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                        width="24px" fill="#FFFFFF">
+                        <path
+                            d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z" />
+                    </svg></span>
+                <img src="NextSecThirdimg.png" class="cardImage" alt="">
+                <h5 class="cardHeading">Caramel Macchiato</h5>
+                <p class="description">Espresso combined with vanilla syrup, steamed milk,</p>
+                <div class="flex gap-full">
+                    <p class="price"><b>Rs. 700</b></p>
+                    <button class="custumMaroon">Order Now</button>
+                </div>
+            </div>
+            <div class="oneBox">
+                <span class="rate"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                        width="24px" fill="#FFFFFF">
+                        <path
+                            d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z" />
+                    </svg></span>
+                <img src="NextSecLastImg.png" class="cardImage" alt="">
+                <h5 class="cardHeading">Hazelnut Latte</h5>
+                <p class="description">Creamy latte infused with premium hazelnut syrup</p>
+                <div class="flex gap-full">
+                    <p class="price"><b>Rs. 750</b></p>
+                    <button class="custumMaroon">Order Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
